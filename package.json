@@ -1,6 +1,6 @@
 {
   "name": "dsh-openrouter-quota",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenRouter quota page for DeepSeek Harness: balance, usage, burn forecast and the Free-model daily request cap in one sidebar page.",
   "license": "MIT",
   "author": "lazofvwupb-crypto",

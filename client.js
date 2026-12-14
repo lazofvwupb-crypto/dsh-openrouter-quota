@@ -511,7 +511,7 @@ window.__ModuleLoader__.load({
         ctx.slots.inject('sidebar.panellist', () => ctx.slots.register({
           name: 'sidebar.panellist',
           id: PANEL_ID,
-          order: 9,
+          order: 8.6,
           label: () => TITLE,
         }, QuotaIcon));
         // The page it opens in the main column.
