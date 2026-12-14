@@ -1,5 +1,10 @@
 # OpenRouter 额度 · DSH 插件
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![DSH plugin](https://img.shields.io/badge/DSH-plugin-8b5cf6)](https://www.dsh.so/)
+
+仓库：https://github.com/lazofvwupb-crypto/dsh-openrouter-quota · 已提交 dsh.so 插件市场审核
+
 在 DeepSeek Harness 里直观看到你的 OpenRouter 额度：**已用多少、还剩多少、按当前速度还能用多久**。
 
 左栏常驻入口（插件市场 / 自动化任务 之间），点开就是一张完整的额度面板；也可以在对话里说「打开界面」随时弹出。
@@ -61,12 +66,13 @@
 ## 安装
 
 ### 方式 A：DSH 插件市场（推荐）
-在 DSH 的「插件市场」里搜索 `openrouter-quota` 安装。
+在 DSH 的「插件市场」里搜索 `openrouter-quota` 安装（已提交 dsh.so 审核，收录后即可搜到）。
 
-### 方式 B：命令行
+### 方式 B：命令行（直接从 GitHub 装）
 ```bash
-dsh plugin --profile desktop add dsh-openrouter-quota
+dsh plugin --profile desktop add github:lazofvwupb-crypto/dsh-openrouter-quota
 ```
+市场收录后也可以直接 `dsh plugin --profile desktop add dsh-openrouter-quota`。
 
 ### 方式 C：本地开发（软链）
 ```powershell
