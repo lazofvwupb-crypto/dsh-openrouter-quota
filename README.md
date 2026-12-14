@@ -66,11 +66,11 @@
 ## 安装
 
 ### 方式 A：DSH 插件市场（推荐）
-在 DSH 的「插件市场」里搜索 `openrouter-quota` 安装（已提交 dsh.so 审核，收录后即可搜到）。
+在 DSH 的「插件市场」里搜索 `openrouter-quota` 安装。已提交到 dsh.so 注册表（2026-12-14，条目审核中），收录后即可搜到。
 
 ### 方式 B：命令行（直接从 GitHub 装）
 ```bash
-dsh plugin --profile desktop add github:lazofvwupb-crypto/dsh-openrouter-quota
+dsh plugin --profile desktop add git+https://github.com/lazofvwupb-crypto/dsh-openrouter-quota
 ```
 市场收录后也可以直接 `dsh plugin --profile desktop add dsh-openrouter-quota`。
 
