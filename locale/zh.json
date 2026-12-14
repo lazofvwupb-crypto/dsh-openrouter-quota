@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenRouter 额度",
+    "description": "左侧导航里的独立页面：一屏看清 OpenRouter 余额、已用额度、分周期用量与烧钱预测。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenRouter quota",
+    "description": "A sidebar page that shows OpenRouter balance, usage, per-window spend, and a burn forecast at a glance.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,5 @@
+# OpenRouter quota bundle layer: mounts the host route that proxies
+# openrouter.ai plus the client panel registered in the sidebar.
+- insert:
+    - id: openrouter-quota
+      name: dsh-openrouter-quota
